@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/dashboard",
+      "destination": "/public/dashboard.html"
+    },
+    {
+      "source": "/test",
+      "destination": "/public/test.html"
+    },
+    {
+      "source": "/tracker.js",
+      "destination": "/public/tracker.js"
+    }
+  ]
+}
